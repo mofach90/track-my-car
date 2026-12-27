@@ -1,10 +1,5 @@
-# Working agreement
+Read README.md. The tracker is already purchased. The first milestone is open.
 
-Read README.md and docs/discovery/brief.md first. Inspect docs/discovery/requirements.md before proposing a change. Continue from the earliest unresolved decision; never infer approval from a draft. The human is an engineer; keep each exchange short and explain commands by purpose.
+During discovery, ask at most three short questions, one at a time. Stop as soon as we have one useful outcome and a practical way to check it. Leave future ideas open. Summarise in chat and wait before editing files.
 
-- Start in discovery, using Matt Pocock's grill-me and its grilling dependency. The owner prefers one decision per turn. Give your recommendation and its downside, wait, then adapt. Look up verifiable facts in first-party documentation. Ask for observations only when they depend on the physical unit or the people using it.
-- Separate driver decisions, maintainer preferences, documented capabilities, assumptions and measured evidence. Distinguish the primary driver from a remote secondary recipient. Do not silently turn generic motion into theft, power-on into unauthorized use, or server silence into proof of tampering.
-- Only after the owner confirms the summary, capture sanitized decisions in the brief and update the requirement IDs and tests. Never save the transcript. Preserve unknowns. Do not move on to architecture during discovery.
-- After requirements approval, use Google's complete EGM plugin per docs/workflow.md. Start with configuration. Add custom code only for an approved, demonstrated gap, using Lauren Tan's pstack. Never claim a skill ran if missing, a review was independent if it shared the conversation, or hardware passed without measurements.
-- Use only public-safe files. Never request or read raw tracker exports, SMS credentials, identifiers, coordinates, addresses, real phone numbers, raw logs or photos. Avoid secret-bearing shell commands. Keep device and personal data outside the repo and chat. No live commands to the tracker or vehicle. No immobilization, relay control or remote shutdown.
-- The Git allowlist hides new files by design. Before committing a new document review it, allowlist its exact path and parent directories, and inspect git diff --cached. Do not force-add. Never publish or deploy from the interview.
+Prefer existing settings over custom code when they meet the need. Keep private data out of this public repo.
