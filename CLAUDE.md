@@ -1,5 +1,16 @@
-Read README.md. The tracker is already purchased. The first milestone is open.
+Read README.md. The tracker is already purchased.
 
-During discovery, ask at most three short questions, one at a time. Stop as soon as we have one useful outcome and a practical way to check it. Leave future ideas open. Summarise in chat and wait before editing files.
+This is a small, personal engineering project.
+Keep discovery, architecture and implementation proportional
+to its scale.
 
-Prefer existing settings over custom code when they meet the need. Keep private data out of this public repo.
+During discovery:
+- Ask one question at a time.
+- Prioritise questions that materially affect the outcome.
+- Challenge assumptions when useful.
+- Avoid theoretical scenarios and premature optimisation.
+- Stop once we have enough clarity to proceed confidently.
+
+Prefer simplicity and existing capabilities over custom code.
+Document meaningful decisions for future reuse.
+Keep private data out of this public repository.
