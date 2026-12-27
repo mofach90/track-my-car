@@ -1,0 +1,13 @@
+# Public discovery phase: only the reviewed documents below enter Git by default.
+# Add further paths deliberately as scope grows. Do not force-add private data.
+*
+!/.gitignore
+!/CLAUDE.md
+!/README.md
+!/docs/
+!/docs/workflow.md
+!/docs/discovery/
+!/docs/discovery/brief.md
+!/docs/discovery/requirements.md
+!/docs/verification/
+!/docs/verification/bench.md
