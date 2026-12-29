@@ -31,6 +31,24 @@ Done when:
 | App notifications, not SMS | Includes the location on a map | Needs mobile data and a running server |
 | Self-host existing software | Keeps control of location history without writing a tracker platform | Updates, uptime and security are our job |
 
+## Starting points for the architecture session
+
+Provisional, not final decisions.
+
+| Candidate | Why | Trade-off |
+| --- | --- | --- |
+| Traccar in Docker | Lists the FMC130, has departure (geofence exit) alerts and phone apps | Push to the official app needs a traccar.org API key; still to be tested |
+| Small Google Cloud VM, not Cloud Run | The tracker needs a raw TCP/UDP port, which Cloud Run does not accept | Costs more than a budget VPS; move to a cheaper provider if needed |
+
+Open questions:
+
+- Do push notifications work with a self-hosted server, or is Telegram better?
+- How do we avoid false departure alerts from GPS drift?
+- VM size, region and monthly cost.
+- Bench test can use a plain IP address. When do we add a domain and HTTPS?
+  Needed before real location data is sent.
+- Backups, updates, and how we notice that the server or tracker is offline.
+
 ## Accepted limits
 
 No alert arrives if the server is down, or if the tracker is jammed, unplugged
